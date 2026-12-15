@@ -2,7 +2,7 @@
 <!DOCTYPE PLUGIN [
   <!ENTITY name      "minisforum-n5-it5571">
   <!ENTITY author    "ltdstudio">
-  <!ENTITY version   "0.2.4">
+  <!ENTITY version   "0.2.5">
   <!ENTITY repo      "https://github.com/ltdstudio/minisforum-n5-it5571">
   <!ENTITY pluginURL "&repo;/raw/main/minisforum-n5-it5571.plg">
   <!ENTITY support   "&repo;/issues">
@@ -31,6 +31,11 @@
 
   <CHANGES>
 ## &version;
+- Add a kernel-matched package for Unraid 7.4.1 / 6.18.64-Unraid
+- Retain packages for 6.18.38-Unraid, 6.18.54-Unraid, and 6.18.58-Unraid
+- Preserve EC/PWM behavior, verified boot cache, and the local Plugins icon
+
+## 0.2.4
 - Add a kernel-matched package for Unraid 7.3.4 / 6.18.58-Unraid
 - Retain packages for 6.18.38-Unraid and 6.18.54-Unraid
 - Preserve driver EC/PWM behavior, verified boot cache, and local Plugins icon

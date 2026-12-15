@@ -50,8 +50,9 @@ Real captures from the validation system (Unraid 7.3.2, kernel 6.18.38-Unraid).
 | Minisforum N5 Air / `N5A` or `N5 AIR` | `F8NAB` | Experimental | Read-only sensors |
 
 N5/F8NAA with BIOS 1.04 is validated on Unraid 7.3.2 / `6.18.38-Unraid`,
-Unraid 7.3.3 / `6.18.54-Unraid`, and Unraid 7.3.4 / `6.18.58-Unraid`.
-Release v0.2.4 provides a separate package for each kernel. The module
+Unraid 7.3.3 / `6.18.54-Unraid`, Unraid 7.3.4 / `6.18.58-Unraid`, and
+Unraid 7.4.1 / `6.18.64-Unraid`. Release v0.2.5 provides a separate package
+for each of these four kernels. The module
 must match `uname -r` exactly; a new package is required after a kernel update.
 
 Unknown DMI pairs are rejected unless a developer uses
